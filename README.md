@@ -1,10 +1,18 @@
-# Reto Automatización QA FrontEnd
+# Kenyo Cochatoma - Playwright Cucumber Automation Challenge
 
 ## Descripción
 
-Este proyecto corresponde a la automatización de pruebas funcionales para la aplicación Sauce Demo utilizando Playwright, Cucumber y TypeScript.
+Proyecto de automatización de pruebas funcionales para la aplicación Sauce Demo utilizando Playwright, Cucumber y TypeScript.
 
-La solución fue desarrollada aplicando el patrón de diseño Page Object Model (POM), permitiendo separar la lógica de interacción con la interfaz de usuario de los escenarios de prueba definidos en Gherkin.
+La solución implementa el patrón de diseño **Page Object Model (POM)** para mantener una separación clara entre los escenarios de prueba, la lógica de negocio y la interacción con la interfaz de usuario. Este enfoque es ampliamente utilizado en frameworks Playwright + Cucumber.  [oai_citation:0‡GitHub](https://github.com/thananauto/playwright-cucumber-ts?utm_source=chatgpt.com)
+
+---
+
+## Repositorio
+
+```text
+https://github.com/kenyo-cochatoma/kenyo-cochatoma-playwright-cucumber
+```
 
 ---
 
@@ -14,12 +22,50 @@ La solución fue desarrollada aplicando el patrón de diseño Page Object Model 
 - Cucumber
 - TypeScript
 - Node.js
+- Page Object Model (POM)
+
+---
+
+## Aplicación Bajo Prueba
+
+```text
+https://www.saucedemo.com/
+```
+
+Usuarios utilizados:
+
+| Usuario | Resultado esperado |
+|----------|----------|
+| standard_user | Login exitoso |
+| locked_out_user | Login inválido |
 
 ---
 
 ## Estructura del Proyecto
 
-text src │ ├── features │   ├── 01-login.feature │   ├── 02-products.feature │   └── 03-checkout.feature │ ├── pages │   ├── LoginPage.ts │   ├── ProductsPage.ts │   ├── CartPage.ts │   └── CheckoutPage.ts │ ├── steps │   ├── login.steps.ts │   ├── products.steps.ts │   └── checkout.steps.ts │ └── support     ├── hooks.ts     └── world.ts 
+```text
+src
+│
+├── features
+│   ├── 01-login.feature
+│   ├── 02-products.feature
+│   └── 03-checkout.feature
+│
+├── pages
+│   ├── LoginPage.ts
+│   ├── ProductsPage.ts
+│   ├── CartPage.ts
+│   └── CheckoutPage.ts
+│
+├── steps
+│   ├── login.steps.ts
+│   ├── products.steps.ts
+│   └── checkout.steps.ts
+│
+└── support
+    ├── hooks.ts
+    └── world.ts
+```
 
 ---
 
@@ -27,27 +73,37 @@ text src │ ├── features │   ├── 01-login.feature │   ├──
 
 Clonar el repositorio:
 
-bash git clone <URL_DEL_REPOSITORIO> 
+```bash
+git clone https://github.com/kenyo-cochatoma/kenyo-cochatoma-playwright-cucumber.git
+```
 
 Ingresar al proyecto:
 
-bash cd reto-playwright-cucumber 
+```bash
+cd kenyo-cochatoma-playwright-cucumber
+```
 
 Instalar dependencias:
 
-bash npm install 
+```bash
+npm install
+```
 
 Instalar navegadores de Playwright:
 
-bash npx playwright install 
+```bash
+npx playwright install
+```
 
 ---
 
 ## Ejecución de Pruebas
 
-Ejecutar todos los escenarios automatizados:
+Ejecutar todos los escenarios:
 
-bash npm test 
+```bash
+npm test
+```
 
 ---
 
@@ -55,8 +111,8 @@ bash npm test
 
 ### Login
 
-- Login exitoso utilizando el usuario standard_user.
-- Validación de login inválido utilizando el usuario locked_out_user.
+- Login exitoso con credenciales válidas.
+- Validación de login inválido para usuario bloqueado.
 
 ### Productos
 
@@ -66,7 +122,7 @@ bash npm test
 ### Checkout
 
 - Completar el proceso de compra.
-- Validar el mensaje de confirmación de compra exitosa.
+- Validar mensaje de compra exitosa.
 
 ---
 
@@ -74,27 +130,35 @@ bash npm test
 
 ### Page Object Model (POM)
 
-Se implementó el patrón Page Object Model para encapsular los elementos y acciones de cada página en clases independientes.
-
-Páginas implementadas:
+Se implementó el patrón Page Object Model para encapsular los elementos y acciones de cada pantalla en clases independientes:
 
 - LoginPage
 - ProductsPage
 - CartPage
 - CheckoutPage
 
-Este enfoque mejora la mantenibilidad, reutilización y legibilidad del código de automatización.
+Beneficios:
+
+- Reutilización de código.
+- Mantenimiento simplificado.
+- Separación entre lógica de negocio y automatización.
+- Mayor legibilidad de los escenarios BDD.
 
 ---
 
-## Resultado Esperado
+## Ejecución Exitosa Esperada
 
-La ejecución de la suite debe finalizar correctamente mostrando un resultado similar a:
-
-text 5 scenarios (5 passed) 29 steps (29 passed) 
+```text
+5 scenarios (5 passed)
+29 steps (29 passed)
+```
 
 ---
 
 ## Autor
 
-Kenyo Cochatoma
+**Kenyo Cochatoma**
+
+QA Automation Engineer
+
+Lima, Perú
