@@ -1,10 +1,10 @@
-# Kenyo Cochatoma - Playwright Cucumber Automation Challenge
+# Kenyo Cochatoma - Playwright Cucumber Automation 
 
 ## Descripción
 
 Proyecto de automatización de pruebas funcionales para la aplicación Sauce Demo utilizando Playwright, Cucumber y TypeScript.
 
-La solución implementa el patrón de diseño **Page Object Model (POM)** para mantener una separación clara entre los escenarios de prueba, la lógica de negocio y la interacción con la interfaz de usuario. Este enfoque es ampliamente utilizado en frameworks Playwright + Cucumber.  [oai_citation:0‡GitHub](https://github.com/thananauto/playwright-cucumber-ts?utm_source=chatgpt.com)
+La solución implementa el patrón de diseño **Page Object Model (POM)** para mantener una separación clara entre los escenarios de prueba, la lógica de negocio y la interacción con la interfaz de usuario. Este enfoque es ampliamente utilizado en frameworks Playwright + Cucumber.
 
 ---
 
